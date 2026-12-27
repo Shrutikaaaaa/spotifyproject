@@ -1,0 +1,16 @@
+{
+	"name": "pankajuberproject",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralindia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "cf8467f0-b575-4c22-95df-b836649d8594",
+		"tenantId": "1e01806a-3ec9-441c-8389-a4eb218a2799"
+	}
+}
